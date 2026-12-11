@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this my site: <my agency: name, city, what we scout, open call day and hours, address, phone and email, fees or commission, timings, the people we represent, partner cities, legal name>. Replace the name, board faces, stories, show claims, crossed-out charges and cities first. Keep the gate script, section ids, the board's name and photo order, four steps, nine frames, five show cards and the wordmark's len; motion is CSS, so add no library. Never invent fees, bookings, shows or contacts; ask me.
 ```
 
-If you vibe code this modeling agency website template for Claude Code, Cursor or Codex, it goes fastest, as [with any editing agent](https://8b.com/templates/vibe-coding/), when the owner supplies the facts: open-call day and hours, address, fees or commission, timings, partner cities and real people. The agent should replace the demo faces, stories and crossed-out charges first, and ask before keeping any claim about shows or bookings. Keep the board's names and portraits in the same order and length, and set the footer wordmark's --len to the new name's character count.
+If you vibe code this modeling agency website template for Claude Code, Cursor or Codex, it goes fastest, as with any editing agent working on an [AI coding website template](https://8b.com/templates/vibe-coding/), when the owner supplies the facts: open-call day and hours, address, fees or commission, timings, partner cities and real people. The agent should replace the demo faces, stories and crossed-out charges first, and ask before keeping any claim about shows or bookings. Keep the board's names and portraits in the same order and length, and set the footer wordmark's --len to the new name's character count.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=modeling-agency-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -78,6 +78,15 @@ This suits an agency that scouts in person and wants to look young and direct. A
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, social, phone, email, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/modeling-agency-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 
